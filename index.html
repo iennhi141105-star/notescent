@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Một phòng lab mùi hương giữa phố Sài Gòn.">
+  <title>NOTE — The Scent Lab | Bản dựng tham khảo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Mùa lễ này, tặng một mùi hương. <a href="#gifts">Xem gợi ý quà <span>↗</span></a></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="NOTE trang chủ">NOTE<span>®</span><small>THE SCENT LAB</small></a>
+    <nav class="desktop-nav" aria-label="Điều hướng chính">
+      <a href="#perfume">Nước hoa</a><a href="#home-scent">Hương thơm</a><a href="#business">Doanh nghiệp</a><a href="#stores">Cửa hàng</a><a href="#journal">Journal</a><a href="#about">Về NOTE</a>
+    </nav>
+    <div class="header-actions"><a class="shop-link" href="#products">Mua online ↗</a><button class="menu-toggle" aria-label="Mở menu" aria-expanded="false">☰</button></div>
+    <div class="mobile-menu" hidden>
+      <a href="#perfume">Nước hoa</a><a href="#home-scent">Hương thơm</a><a href="#business">Doanh nghiệp</a><a href="#stores">Cửa hàng</a><a href="#journal">Journal</a><a href="#about">Về NOTE</a>
+      <a href="#products">Mua online ↗</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A SAIGON SCENT LAB · EST. 2018</p>
+        <h1>Smell like a<br><em>STATEMENT!</em></h1>
+        <p class="hero-sub">Một phòng lab mùi hương, giữa phố Sài Gòn.</p>
+        <p class="hero-desc">Người ta có thể quên hôm ấy bạn mặc gì, nhưng sẽ nhớ bạn thơm như thế nào. Có thể là mùi chanh chua mát của một buổi trưa, cũng có thể là mùi gỗ ấm của một buổi chiều.</p>
+        <div class="hero-buttons"><a class="button button-dark" href="#stores">Thử tại cửa hàng</a><a class="text-link" href="#perfume">Chọn mùi của bạn ↗</a></div>
+        <p class="hero-note">Cả ba cửa hàng NOTE ở TP.HCM đều mở cửa mỗi ngày và có chai thử đủ chín mùi nước hoa.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo photo-one"></div><div class="hero-photo photo-two"></div>
+        <div class="hero-stamp">SCENT<br>IS A<br>MEMORY.</div>
+        <span class="vertical-caption">ILLUSTRATED EDITION — 2026</span>
+      </div>
+    </section>
+
+    <section class="featured section-pad" id="perfume">
+      <div class="section-heading"><div><p class="eyebrow">THE PERFUME COLLECTION</p><h2>Một mùi hương.<br><em>Một dấu ấn riêng.</em></h2></div><p class="heading-note">Illustrated Edition · đã có tại cửa hàng</p></div>
+      <div class="feature-stage">
+        <div class="feature-image" id="featureImage"><span class="image-label">01 / 06</span></div>
+        <div class="feature-info"><p class="eyebrow" id="featureType">ILLUSTRATED EDITION</p><h3 id="featureName">Lemonmelon</h3><p id="featureDesc">Chanh chua và dưa lưới mát lạnh. Dành cho ngày nắng gắt.</p><p class="notes" id="featureNotes">LEMON · MELON · CEDARWOOD</p><a class="text-link" href="#products">Khám phá mùi hương ↗</a>
+          <div class="slider-controls"><button id="prevScent" aria-label="Mùi trước">←</button><span id="slideCount">01 — 06</span><button id="nextScent" aria-label="Mùi tiếp theo">→</button></div>
+        </div>
+      </div>
+      <div class="scent-tabs" id="scentTabs">
+        <button class="active" data-index="0">01 <span>Lemonmelon</span></button><button data-index="1">02 <span>Not A Rose</span></button><button data-index="2">03 <span>Dance In The Wind</span></button><button data-index="3">04 <span>Tale Of Hinoki</span></button><button data-index="4">05 <span>At The Sawmill</span></button><button data-index="5">06 <span>Her Talisman</span></button>
+      </div>
+    </section>
+
+    <section class="collection section-pad">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR NOTE</p><h2>Từ chua mát<br><em>tới ấm đậm.</em></h2></div><p class="heading-note">Các mùi hương được sắp xếp theo sắc thái cảm nhận.</p></div>
+      <div class="product-grid" id="products">
+        <article class="product-card"><div class="product-photo p-lemon"><span>01</span></div><p class="eyebrow">FRESH · CITRUS</p><h3>Lemonmelon</h3><p>Chanh chua và dưa lưới mát lạnh.</p><a href="#stores">Xem mùi này ↗</a></article>
+        <article class="product-card"><div class="product-photo p-rose"><span>02</span></div><p class="eyebrow">GREEN · FLORAL</p><h3>Not A Rose</h3><p>Đại hoàng chua xanh, lý chua đen mát.</p><a href="#stores">Xem mùi này ↗</a></article>
+        <article class="product-card"><div class="product-photo p-wind"><span>03</span></div><p class="eyebrow">FRUITY · AIRY</p><h3>Dance In The Wind</h3><p>Đào mọng và hoa mộc trong gió chiều.</p><a href="#stores">Xem mùi này ↗</a></article>
+      </div>
+      <div class="center-link"><a class="button button-outline" href="#products">Xem cả chín mùi</a></div>
+    </section>
+
+    <section class="packaging section-pad">
+      <div class="packaging-image"></div><div class="packaging-copy"><p class="eyebrow">TWO WAYS TO WEAR YOUR NOTE</p><h2>Một mùi hương,<br><em>hai bao bì.</em></h2><p>Chọn Illustrated Edition với nhãn dán minh hoạ kể câu chuyện riêng, hoặc Minimal Edition với thiết kế trơn tinh giản.</p><a class="text-link" href="#products">Khám phá bộ sưu tập ↗</a></div>
+    </section>
+
+    <section class="home-scent section-pad" id="home-scent">
+      <div class="section-heading"><div><p class="eyebrow">SCENT FOR EVERY SPACE</p><h2>Không chỉ có<br><em>nước hoa.</em></h2></div><p class="heading-note">NOTE cũng làm mùi hương cho căn nhà và chiếc xe của bạn.</p></div>
+      <div class="category-tabs" role="tablist" aria-label="Danh mục hương thơm">
+        <button class="selected" data-category="diffuser">Que khuếch tán</button><button data-category="spray">Xịt phòng</button><button data-category="oil">Tinh dầu</button><button data-category="car">Hương treo xe</button><button data-category="blend">Tinh dầu phối sẵn</button><button data-category="gift">Quà tặng</button>
+      </div>
+      <div class="category-feature"><div class="category-image" id="categoryImage"></div><div class="category-copy"><p class="eyebrow" id="categoryEyebrow">SCENT YOUR HOME</p><h3 id="categoryTitle">Que khuếch tán</h3><p class="category-meta" id="categoryMeta">45 ml · mười tám mùi</p><p id="categoryDesc">Mười tám mùi trong lọ thuỷ tinh 45 ml, từ Hinoki khô, Sandalwood mịn tới Jasmine, Lotus và Cinnamon ấm.</p><div class="category-tags" id="categoryTags"><span>Tale Of Hinoki</span><span>Sacred Wood</span><span>Jasmine Tea</span></div><a class="text-link" href="#products">Khám phá danh mục ↗</a></div></div>
+    </section>
+
+    <section class="business section-pad" id="business"><div class="business-copy"><p class="eyebrow">FOR BUSINESS</p><h2>Mùi hương<br><em>làm riêng cho bạn.</em></h2><p>Từ quà tặng doanh nghiệp đến workshop trải nghiệm và mùi hương thương hiệu — cùng NOTE tạo nên dấu ấn khó quên.</p><a class="button button-dark" href="#contact">Trao đổi dự án ↗</a></div><div class="business-image"><span>SCENT EXPERIENCE<br>FOR YOUR BRAND</span></div></section>
+
+    <section class="stores section-pad" id="stores"><div class="section-heading"><div><p class="eyebrow">COME SAY HELLO</p><h2>Thử trên da,<br><em>rồi hãy chọn.</em></h2></div><p class="heading-note">Hương đổi dần trong vài phút đầu trên da. Ghé cửa hàng, xịt lên cổ tay và để mùi hương kể câu chuyện.</p></div>
+      <div class="store-grid"><article><span class="store-number">01 / QUẬN 1</span><h3>NOTE — The Scent Lab</h3><p>Tầng 2, 42 Nguyễn Huệ<br>(The Cafe Apartment), Quận 1</p><p>09:00–22:00 mỗi ngày</p><a href="https://maps.google.com/?q=42+Nguyen+Hue+Ho+Chi+Minh+City" target="_blank" rel="noreferrer">Chỉ đường ↗</a></article><article><span class="store-number">02 / THẢO ĐIỀN</span><h3>R Space / R Parfums</h3><p>34 Nguyễn Duy Hiệu,<br>Thảo Điền</p><p>08:00–18:00 mỗi ngày</p><a href="https://maps.google.com/?q=34+Nguyen+Duy+Hieu+Thu+Duc" target="_blank" rel="noreferrer">Chỉ đường ↗</a></article><article><span class="store-number">03 / QUẬN 1</span><h3>Saigon Scent Lab</h3><p>Tầng 3, 26 Lý Tự Trọng,<br>Quận 1</p><p>10:00–21:30 mỗi ngày</p><a href="https://maps.google.com/?q=26+Ly+Tu+Trong+Ho+Chi+Minh+City" target="_blank" rel="noreferrer">Chỉ đường ↗</a></article></div>
+    </section>
+    <section class="journal section-pad" id="journal"><p class="eyebrow">NOTES FROM THE LAB</p><h2>Những câu chuyện<br><em>có mùi hương.</em></h2><a class="text-link" href="#about">Đọc Journal ↗</a></section>
+  </main>
+  <footer id="about"><div class="footer-brand">NOTE<small>THE SCENT LAB</small></div><div><p class="eyebrow">EXPLORE</p><a href="#perfume">Nước hoa</a><a href="#home-scent">Hương thơm</a><a href="#business">Doanh nghiệp</a></div><div id="contact"><p class="eyebrow">SAY HELLO</p><a href="mailto:hello@thescentnote.com">Liên hệ NOTE</a><a href="#stores">Hệ thống cửa hàng</a><a href="#journal">Journal</a></div><div class="footer-bottom">© 2026 NOTE — THE SCENT LAB <span>SAIGON, VIETNAM</span><a href="#home">Lên đầu trang ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
